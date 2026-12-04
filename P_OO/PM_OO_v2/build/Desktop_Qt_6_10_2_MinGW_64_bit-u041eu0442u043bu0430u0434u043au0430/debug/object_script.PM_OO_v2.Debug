@@ -1,0 +1,15 @@
+debug/main.o
+debug/pm_cod.o
+debug/pm_sod.o
+debug/networklib.o
+debug/hotserialization.o
+debug/warmserialization.o
+debug/mainwindow.o
+debug/simulationengine.o
+debug/maprenderer.o
+debug/mapwidget.o
+debug/moc_mainwindow.o
+debug/moc_pm_cod.o
+debug/moc_pm_sod.o
+debug/moc_simulationengine.o
+debug/moc_mapwidget.o

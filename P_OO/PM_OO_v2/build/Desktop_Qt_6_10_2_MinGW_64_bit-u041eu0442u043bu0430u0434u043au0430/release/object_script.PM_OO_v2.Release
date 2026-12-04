@@ -1,0 +1,15 @@
+release/main.o
+release/pm_cod.o
+release/pm_sod.o
+release/networklib.o
+release/hotserialization.o
+release/warmserialization.o
+release/mainwindow.o
+release/simulationengine.o
+release/maprenderer.o
+release/mapwidget.o
+release/moc_mainwindow.o
+release/moc_pm_cod.o
+release/moc_pm_sod.o
+release/moc_simulationengine.o
+release/moc_mapwidget.o
